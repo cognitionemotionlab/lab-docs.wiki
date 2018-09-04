@@ -1,5 +1,6 @@
 Every experiment that we conduct will have a binder with all of the relevant materials in it. The color of binder depends on what kind of experiment was conducted. The color coding is:
 	- Red – Wireless Biopac
+
 	- Blue – Wired Biopac
 	- Green – Eye Tracking
 	- Black – CRM
