@@ -32,13 +32,13 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ## Standard Programs and Experiment Examples
 
-###Psychophysiology
+### Psychophysiology
 
-###Eye Tracking
+### Eye Tracking
 
-###Continuous Response Measurement
+### Continuous Response Measurement
 
-###Behavioral/Big Lab Studies
+### Behavioral/Big Lab Studies
 *[[Motivational Activation Measure (MAM)]]
 *[[Asteroid Impact]]
 
