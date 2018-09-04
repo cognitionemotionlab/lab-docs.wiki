@@ -1,0 +1,1 @@
+This is a placeholder for a page that describes the process for recruiting using Acquity.
