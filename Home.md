@@ -61,6 +61,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 * [[Using R for Data Analysis]]: This is a list of helpful R resources.
+* [[Using Python for Social Science]]: This is a list of helpful Python introductions and resources.
 
 ---
 
