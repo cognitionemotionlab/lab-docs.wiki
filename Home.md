@@ -16,10 +16,6 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Lab Resources]]: Details for our lab workstations (both in the CCR and in the Science Communication Collaborative).
 * [[Lab Storage Practices]]: Details for how our lab practices safe storage procedures for all of our experiment files, raw data, cleaned data, analysis scripts, and output.
 
-## Helpful Tips
-* [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
-* [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
-
 ## Lab Scheduling and Communication
 * Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 * Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
@@ -33,6 +29,10 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
+
+## Code and Pseudo-Code Tips and Tricks
+* [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
+* [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 
 ## Helpful Tips for Trainees
 
@@ -63,4 +63,4 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * Cacioppo, 2008: [A letter to young scientists](https://www.psychologicalscience.org/observer/a-letter-to-young-scientists)
 
 
-Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo, on which this wiki was modeled.
+Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo and the [Cognitive Communication Science Lab](https://github.com/cogcommscience-lab/lab-docs/wiki), on which this wiki was modeled.
