@@ -34,7 +34,9 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 
-## Helpful Tips for Trainees
+---
+
+## Helpful Articles for Trainees
 
 ### Inclusion and Diversity
 * Freeman, 2018: [LGBTQ scientists are still left out](https://www.nature.com/articles/d41586-018-05587-y)
