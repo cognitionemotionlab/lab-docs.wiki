@@ -24,7 +24,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ## Expectations
 * [[Lab Manual]]: Everything you need to know about working in the lab.
-* [[Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
+* [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
 
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
