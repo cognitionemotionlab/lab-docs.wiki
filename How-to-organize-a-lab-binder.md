@@ -1,10 +1,14 @@
 Every experiment that we conduct will have a binder with all of the relevant materials in it. The color of binder depends on what kind of experiment was conducted. The color coding is:
-	- Red – Wireless Biopac
+	
+- Red – Wireless Biopac
 
-	- Blue – Wired Biopac
-	- Green – Eye Tracking
-	- Black – CRM
-	- White – Large Experimental Lab
+- Blue – Wired Biopac
+
+- Green – Eye Tracking
+
+- Black – CRM
+	
+- White – Large Experimental Lab
 
 For the sake of being able to find information years after we complete the experiment, these binders need to have some specific information in them every time. First, these binders should be 1” with the clear slip cover. Second, the first page of the IRB-approved Informed Consent Statement for the study should go in that front slipcover. Third, every binder will have a few tabbed dividers inside so that we can store some relevant information. That information is as follows:
 
