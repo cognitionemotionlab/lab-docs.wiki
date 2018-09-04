@@ -1,8 +1,10 @@
-# Welcome to the Cognition & Emotion Lab Lab Manual!
+Cognition & Emotion Lab Manual
 
 Welcome to the Cognitive & Emotion Lab in the College of Media & Communication at Texas Tech University. We are really glad to have you in the lab and look forward to the awesome things we will accomplish together. We hope that your time in the lab helps you develop multiple skills (e.g., programming, data analysis, writing) as you learn about communication science. We work hard in the lab, and take our research seriously. But we also like to have fun, and hope that you do to!
 
 This lab manual was originally inspired by a mentoring workshop that a friend of the lab (Richard Huskey) attended facilitated by Professor Stephanie Robert from the University of Wisconsin-Madison. It borrows heavily from ideas presented in that workshop, but also from the Aly Lab Manual and from [Richard's lab](https://github.com/cogcommscience-lab/lab-docs/wiki) as well. In fact, some key sections are lightly edited from these Lab manuals. Like our lab, this document is a work in progress and will evolve over time. Want to add something, or see an idea better articulated? Then talk with Justin!
+
+---
 
 ## Computing
 * [[Git]]: A quick introduction on how to use Git and GitHub for version control.
