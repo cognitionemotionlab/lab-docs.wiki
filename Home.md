@@ -13,11 +13,11 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
 * [[Helpful Articles for Trainees]]: Here is a (completely non-exhaustive) list of helpful articles for anyone interested in a career in science.
 
-## Lab Infrastructure
+## Infrastructure
 * [[Lab Resources]]: Details for our lab workstations (both in the CCR and in the Science Communication Collaborative).
 * [[Lab Storage Practices]]: Details for how our lab practices safe storage procedures for all of our experiment files, raw data, cleaned data, analysis scripts, and output.
 
-## Lab Scheduling and Communication
+## Scheduling and Communication
 * Calendar: We are in the process of creating an Outlook group calendar. Please contact Justin for access.
 * Slack: Our lab uses [Slack](https://ttucel.slack.com) for general communication.
 * [[Recruiting Using Sona]]: We will use Sona to recruit undergraduate subjects from the TTU CoMC subject pool.
