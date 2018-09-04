@@ -6,7 +6,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ---
 
-#General Lab Information
+# General Lab Information
 
 ## Expectations
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
@@ -27,7 +27,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ---
 
-#Research Best Practices and Standard Programs
+# Research Best Practices and Standard Programs
 
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
