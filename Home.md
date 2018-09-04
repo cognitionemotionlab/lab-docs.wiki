@@ -23,7 +23,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
 
 ## Expectations
-* [[Lab Manual]]: Everything you need to know about working in the lab.
+* [[Lab Expectations]]: Everything you need to know about working in the lab.
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
 
 ## Contribute
