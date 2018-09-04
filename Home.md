@@ -30,6 +30,8 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 # Research Best Practices and Standard Programs
 
+* [[How to organize a lab binder]]: What to include in every lab binder.
+
 ## Standard Programs and Experiment Examples
 
 ### Psychophysiology
