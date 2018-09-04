@@ -20,3 +20,5 @@ In addition, there are several of the digital channels that trigger for every pu
 Here is a sample code that we have used with success to trigger Channel 15 in AcqKnowledge:
 
 <128:57360:10>
+
+As of mid-Fall 2018, the PCI-card Parallel Ports are being replaced by [LabJack](https://labjack.com/products/u3) connections. This document will be updated as appropriate when these replacements are complete and testing has been done.
