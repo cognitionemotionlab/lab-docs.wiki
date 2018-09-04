@@ -18,7 +18,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 
-## Lab Resources
+## Lab Scheduling and Communication
 * Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
 * Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
 
