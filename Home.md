@@ -33,6 +33,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ## Standard Programs and Experiment Examples
 
 ### Psychophysiology
+* [[TTL Signals]]: How to send and receive TTL triggers.
 
 ### Eye Tracking
 
