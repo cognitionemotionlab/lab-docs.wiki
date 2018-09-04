@@ -18,6 +18,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * Calendar: We are in the process of creating an Outlook group calendar. Please contact Justin for access.
 * Slack: Our lab uses [Slack](https://ttucel.slack.com) for general communication.
 * [[Recruiting Using Sona]]: We will use Sona to recruit undergraduate subjects from the TTU CoMC subject pool.
+* [[Recruiting Using Acquity]]: We will use Acquity to recruit from the general public.
 
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
