@@ -6,23 +6,17 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ---
 
-## Computing
-* [[Git]]: A quick introduction on how to use Git and GitHub for version control.
-* [[Styleguide]]: How to write code in the lab.
-* [GitHub](https://github.com/cogcommscience-lab): We have a CEL Lab GitHub repo. Please use it.
-* [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
+## Expectations
+* [[Lab Expectations]]: Everything you need to know about working in the lab.
+* [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
 
 ## Data Storage
 * [[Lab Resources]]: Details for our lab workstations (both in the CCR and in the Science Communication Collaborative).
 * [[Lab Storage Practices]]: Details for how our lab practices safe storage procedures for all of our experiment files, raw data, cleaned data, analysis scripts, and output.
 
 ## Lab Scheduling and Communication
-* Calendar: [CCS Lab Calendar](https://calendar.google.com/calendar/embed?src=umn.edu_ttu48k449hpai0ai67025jfbc0%40group.calendar.google.com&ctz=America%2FLos_Angeles)
-* Slack: Our lab uses [Slack](https://cogcommscience.slack.com) for general communication.
-
-## Expectations
-* [[Lab Expectations]]: Everything you need to know about working in the lab.
-* [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
+* Calendar: We are in the process of creating an Outlook group calendar. Please contact Justin for access.
+* Slack: Our lab uses [Slack](https://ttucel.slack.com) for general communication.
 
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
@@ -30,7 +24,11 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
 
-## Code and Pseudo-Code Tips and Tricks
+## Version Control and Coding Best Practices
+* [[Git]]: A quick introduction on how to use Git and GitHub for version control.
+* [[Styleguide]]: How to write code in the lab.
+* [GitHub](https://github.com/cognitionemotionlab): We have a CEL Lab GitHub repo. Please use it.
+* [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 
