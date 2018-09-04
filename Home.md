@@ -6,6 +6,8 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ---
 
+#General Lab Information
+
 ## Expectations
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
@@ -22,6 +24,10 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
+
+---
+
+#Research Best Practices and Standard Programs
 
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
