@@ -39,8 +39,8 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ### Continuous Response Measurement
 
 ### Behavioral/Big Lab Studies
-*[[Motivational Activation Measure (MAM)]]
-*[[Asteroid Impact]]
+* [[Motivational Activation Measure (MAM)]]
+* [[Asteroid Impact]]
 
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
