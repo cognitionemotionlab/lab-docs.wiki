@@ -30,6 +30,18 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 # Research Best Practices and Standard Programs
 
+## Standard Programs and Experiment Examples
+
+###Psychophysiology
+
+###Eye Tracking
+
+###Continuous Response Measurement
+
+###Behavioral/Big Lab Studies
+*[[Motivational Activation Measure (MAM)]]
+*[[Asteroid Impact]]
+
 ## IRB
 * [[IRB]]: How to complete IRB training at TTU.
 
@@ -42,8 +54,5 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
 
 ---
-
-
-
 
 Thanks to RILAB for their [lab-docs](https://github.com/RILAB/lab-docs) repo and the [Cognitive Communication Science Lab](https://github.com/cogcommscience-lab/lab-docs/wiki), on which this wiki was modeled.
