@@ -54,8 +54,8 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[IRB]]: How to complete IRB training at TTU.
 
 ## Version Control and Coding Best Practices
-* [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [[Styleguide]]: How to write code in the lab.
+* [[Git]]: A quick introduction on how to use Git and GitHub for version control.
 * [GitHub](https://github.com/cognitionemotionlab): We have a CEL Lab GitHub repo. Please use it.
 * [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
