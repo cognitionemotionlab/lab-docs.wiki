@@ -11,6 +11,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ## Expectations
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
+* [[Helpful Articles for Trainees]]: Here is a (completely non-exhaustive) list of helpful articles for anyone interested in a career in science.
 
 ## Lab Infrastructure
 * [[Lab Resources]]: Details for our lab workstations (both in the CCR and in the Science Communication Collaborative).
