@@ -1,0 +1,1 @@
+This is a placeholder for information related to the scheduling process for a study in the CCR.
