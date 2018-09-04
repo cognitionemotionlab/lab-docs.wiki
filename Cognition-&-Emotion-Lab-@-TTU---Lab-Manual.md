@@ -24,6 +24,10 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ## Contribute
 * [[Contributing to the Lab Wiki]]: How you can add to the Wiki.
 
+## Lab Citations
+* [[Conference Publications]]: Conference publications and talks that have come out of the lab.
+* [[Journal Articles and Book Chapters]]: Refereed articles and chapters from the lab.
+
 ---
 
 # Research Best Practices and Standard Programs
