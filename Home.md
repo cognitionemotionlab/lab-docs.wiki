@@ -10,7 +10,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
 
-## Data Storage
+## Lab Infrastructure
 * [[Lab Resources]]: Details for our lab workstations (both in the CCR and in the Science Communication Collaborative).
 * [[Lab Storage Practices]]: Details for how our lab practices safe storage procedures for all of our experiment files, raw data, cleaned data, analysis scripts, and output.
 
