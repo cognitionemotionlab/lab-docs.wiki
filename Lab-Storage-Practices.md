@@ -1,0 +1,1 @@
+This is a placeholder for information about how data can and should be stored.
