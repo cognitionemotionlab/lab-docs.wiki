@@ -59,7 +59,7 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 * [GitHub](https://github.com/cognitionemotionlab): We have a CEL Lab GitHub repo. Please use it.
 * [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
-* [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. This is a crash course in LaTeX as a writing environment.
+* [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. Here are some resources that will help get your started using LaTeX as a writing environment.
 * [[Using R for Data Analysis]]: This is a list of helpful R resources.
 * [[Using Python for Social Science]]: This is a list of helpful Python introductions and resources.
 
