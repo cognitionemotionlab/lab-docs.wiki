@@ -18,9 +18,9 @@ We are lucky to have an incredible amount of research infrastructure available t
 
 There are three Psychophysiology labs in the CCR. Two are wireless [Biopac](https://www.biopac.com) MP150s and one is a wired MP150. These labs can be arranged in a number of ways to help the researcher. However, in general, these spaces are organized so that one wireless lab and one wired lab are positioned in the backrooms of 061, and one wireless lab is organized as a mobile lab solution. This can be changed, but you will always need to talk to Glenn, Paul, Kristina, and Justin before you make ANY changes to the lab arrangements. We have a number of researchers who use these spaces and our settings should never be changed mid-experiment.
 
-When using the mobile lab, you will need two laptops (Kristina has these). One laptop has [AcqKnowledge] (https://www.biopac.com/product-category/research/software/), and the other has the stimulus presentation software installed. In addition, the stimulus presentation laptop can also control one of the Tobii eye-tracking systems using [Tobii Pro Lab] (https://www.tobiipro.com/product-listing/tobii-pro-lab/).
+When using the mobile lab, you will need two laptops (Kristina has these). One laptop has [AcqKnowledge](https://www.biopac.com/product-category/research/software/), and the other has the stimulus presentation software installed. In addition, the stimulus presentation laptop can also control one of the Tobii eye-tracking systems using [Tobii Pro Lab](https://www.tobiipro.com/product-listing/tobii-pro-lab/).
 
-In addition, as of mid-Fall 2018, every stimulus presentation computer in the psychophysiology suite has [PsychoPy installed] (http://psychopy.org). 
+In addition, as of mid-Fall 2018, every stimulus presentation computer in the psychophysiology suite has [PsychoPy installed](http://psychopy.org). 
 
 #### Eye Tracking Rooms
 
