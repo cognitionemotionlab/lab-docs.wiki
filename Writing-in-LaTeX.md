@@ -1,0 +1,5 @@
+There are a number of different ways to write academic papers. Perhaps the most popular (and most loathsome) tool is Microsoft Word. It isn't that Word is bad necessarily, but it is that Word is neither on the cloud, nor built for ease of use by academics. Most papers in the lab will be written using a specific coding language called LaTeX.
+
+Perhaps the easiest place to get started with LaTex is the introduction from [ShareLatex](https://www.sharelatex.com/learn/Learn_LaTeX_in_30_minutes). In general, LaTeX allows us to collaboratively write our papers and create the bibliographies as we write the paper. 
+
+Typically, these LaTeX documents have to be converted to PDF or even to .doc files for submission to journals. That is fine. The pain of having to go through this process is worth it compared to the non-collaborative nature of Word. In the case of Revise and Resubmit decisions, the papers are imported to Google Docs and edited there for resubmission.
