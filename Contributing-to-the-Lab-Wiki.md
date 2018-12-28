@@ -6,7 +6,7 @@ For brand new users, follow these steps to get started:
 2. Email Justin (justin.r.keene@ttu.edu) asking for contributor access. Be sure to include your GitHub user name
 3. There are two ways to edit the Wiki:
 	* Using GitHub's online WYSIWYG editor
-	* Cloning the markdown files on your local system and editing them locally
+	* Cloning the markdown files on your local system and editing them locally (there are two ways to do this, as noted below. Pick the one that works the easiest for you so that there aren't any barriers to your desire to add to the wiki.)
 
 To clone the lab wiki, enter this command in a terminal
 NOTE: This assumes:
@@ -18,6 +18,8 @@ NOTE: This assumes:
 ```bash
 $ git clone git@github.com:https://github.com/cognitionemotionlab/lab-docs.wiki.git
 ```
+
+You can also edit, commit, and push any changes to the Wiki via [RStudio](https://www.rstudio.com/) by following [these directions](http://happygitwithr.com/index.html).
 
 # Quick Tips
 GitHub uses a [special flavor of markdown](https://help.github.com/categories/writing-on-github/). It is easy to use, but 
