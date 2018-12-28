@@ -56,7 +56,8 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 ## Version Control and Coding Best Practices
 * [[Styleguide]]: How to write code in the lab.
 * [[Git]]: A quick introduction on how to use Git and GitHub for version control.
-* [GitHub](https://github.com/cognitionemotionlab): We have a CEL Lab GitHub repo. Please use it.
+* [GitHub](https://github.com/cognitionemotionlab): We have a CEL Lab GitHub repo. Please use it as you see fit, but you can also create your own repositories and then add all of the lab members and the lab Git account as collaborators.
+* [Integrating RStudio and Github for version control](http://happygitwithr.com/index.html): We use RStudio for programming and running data analysis using R. The software is also powerful enough to handle version control via Git (and is how Justin edits his Git repo's as well).
 * [Introduction to Unix](https://swcarpentry.github.io/swc-releases/2017.08/shell-novice/): Learn how to use the Unix Shell
 * [[Shell Basics]]: New to a shell? Here is a crash course on how to use a shell in a Unix environment.
 * [[Writing in LaTeX]]: We write papers (typically) in ShareLatex. Here are some resources that will help get your started using LaTeX as a writing environment.
