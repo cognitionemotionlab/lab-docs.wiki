@@ -19,6 +19,7 @@
 
 ### Tips for Programming
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
+* Bryan & Others: [Using Git and RStudio together](http://happygitwithr.com)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
