@@ -17,10 +17,27 @@
 ### Tips for Writing
 * Mensh & Kording, 2017: [Ten simple rules for structuring papers](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005619)
 
-### Tips for Programming
+### Tips for Developing Presentations
+* Campbell, 2019: [11 tips for presenting at a conference](https://www.exordo.com/blog/presenting-at-a-conference/?fbclid=IwAR2MvAATXY6sf6g67m21ZR9Om6f3ugQ0XWCzajVUtqkIN9VEQf-EeblvOE8)
+* Golash-Boza, 2018: [6 Tips for Giving a Fabulous Academic Presentation](https://www.wiley.com/network/researchers/promoting-your-article/6-tips-for-giving-a-fabulous-academic-presentation?fbclid=IwAR3mT8qAcMpao7iOoBb1hCSnyLzn9AOqFEfrtVSdxhFI8n_17-dr5rTyjEg)
+
+### Tips for Developing Posters for Conferences
+
+* Morrison, 2019: [Creating a Better Scientific Poster] (https://osf.io/ef53g/)
+* Morrison, 2019: [Video Explaining the Need for Better Posters] (https://www.youtube.com/watch?v=1RwJbhkCA58&feature=youtu.be)
+
+### Tips for Programming (Git, R, and Python)
 * Bilschak, Davenport, & Wilson, 2016: [A Quick Introduction to Version Control with Git and GitHub](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004668)
 * Bryan & Others: [Using Git and RStudio together](http://happygitwithr.com)
+* Cheat Sheets for R: [Using the TidyVerse](https://www.rstudio.com/resources/cheatsheets/)
+* Creating Rain Plots in R: [From Micah Allen](https://micahallen.org/2018/03/15/introducing-raincloud-plots/)
 
 ### Philosophy of Science
 * Schwartz, 2008: [The importance of stupidity in scientific research](http://jcs.biologists.org/content/121/11/1771.long)
 * Cacioppo, 2008: [A letter to young scientists](https://www.psychologicalscience.org/observer/a-letter-to-young-scientists)
+
+### Research Design and Simulators
+* Pre-thinking your research efforts: [Declare Design](https://declaredesign.org)
+
+### Linear Mixed Models Readings
+* Readings for anyone interested in linear and multi-level modeling: [Reading List]http://jakewestfall.org/blog/index.php/2015/06/20/reading-list-introduction-to-linear-mixed-models-for-cognitive-scientists/
