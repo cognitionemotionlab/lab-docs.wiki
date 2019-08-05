@@ -8,6 +8,9 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 # General Lab Information
 
+## Writing Priorities
+* [[Writing Priorities]]: How we organize our writing priorities to maximize our effort.
+
 ## Expectations
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
 * [[Mentor and Mentee Expectations]]: What is expected of you, and what you can expect of the PIs in this lab.
