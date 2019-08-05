@@ -8,8 +8,9 @@ This lab manual was originally inspired by a mentoring workshop that a friend of
 
 # General Lab Information
 
-## Writing Priorities
+## Writing Priorities and Guidelines
 * [[Writing Priorities]]: How we organize our writing priorities to maximize our effort.
+* [[Authorship Guidelines]]: How we decide authorship/contributorship on manuscripts.
 
 ## Expectations
 * [[Lab Expectations]]: Everything you need to know about working in the lab.
